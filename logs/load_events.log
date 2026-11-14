@@ -1,0 +1,1125 @@
+2026-11-11 15:39:59 generate_load started
+2026-11-11 22:09:11 generate_load started
+2026-11-11 22:20:20 START cpu_ramp
+2026-11-11 22:20:21   cpu step 38%
+2026-11-11 22:20:23   cpu step 68%
+2026-11-11 22:20:23 END cpu_ramp
+2026-11-11 22:30:39 START web_traffic c=1 173s
+2026-11-11 22:33:32 END web_traffic
+2026-11-11 22:44:50 START disk_io 537MB
+2026-11-11 22:47:13 END disk_io
+2026-11-11 22:59:55 START mem_ramp
+2026-11-11 22:59:55   mem step 27%
+2026-11-11 22:59:55   mem step 35%
+2026-11-11 22:59:56   mem step 46%
+2026-11-11 22:59:56 END mem_ramp
+2026-11-11 23:08:59 START web_traffic c=1 228s
+2026-11-11 23:12:47 END web_traffic
+2026-11-11 23:23:30 START disk_io 744MB
+2026-11-11 23:25:17 END disk_io
+2026-11-11 23:33:00 START backup
+2026-11-11 23:36:00 END backup
+2026-11-11 23:47:33 START web_traffic c=2 151s
+2026-11-11 23:50:04 END web_traffic
+2026-11-12 00:01:13 START cpu_ramp
+2026-11-12 00:01:13   cpu step 22%
+2026-11-12 00:01:13   cpu step 50%
+2026-11-12 00:01:13   cpu step 67%
+2026-11-12 00:01:13   cpu step 94%
+2026-11-12 00:01:13 END cpu_ramp
+2026-11-12 00:09:20 START web_traffic c=1 172s
+2026-11-12 00:12:12 END web_traffic
+2026-11-12 00:18:41 START mixed cpu=66% mem=36%
+2026-11-12 00:18:41 END mixed
+2026-11-12 00:25:35 START cpu_ramp
+2026-11-12 00:25:35   cpu step 30%
+2026-11-12 00:25:36   cpu step 60%
+2026-11-12 00:25:36   cpu step 87%
+2026-11-12 00:25:36   cpu step 100%
+2026-11-12 00:25:36 END cpu_ramp
+2026-11-12 00:35:47 START leak
+2026-11-12 00:41:44 END leak
+2026-11-12 00:53:07 START burst
+2026-11-12 00:53:07 END burst
+2026-11-12 01:03:05 START mixed cpu=62% mem=25%
+2026-11-12 01:03:06 END mixed
+2026-11-12 01:08:06 START cpu_ramp
+2026-11-12 01:08:06   cpu step 18%
+2026-11-12 01:08:07   cpu step 48%
+2026-11-12 01:08:07   cpu step 72%
+2026-11-12 01:08:07 END cpu_ramp
+2026-11-12 01:17:39 START cpu_ramp
+2026-11-12 01:17:39   cpu step 27%
+2026-11-12 01:17:40   cpu step 45%
+2026-11-12 01:17:40   cpu step 74%
+2026-11-12 01:17:40 END cpu_ramp
+2026-11-12 01:27:12 START mem_ramp
+2026-11-12 01:27:12   mem step 28%
+2026-11-12 01:27:13   mem step 41%
+2026-11-12 01:27:13   mem step 53%
+2026-11-12 01:27:13   mem step 64%
+2026-11-12 01:27:13 END mem_ramp
+2026-11-12 01:33:05 START mem_ramp
+2026-11-12 01:33:05   mem step 17%
+2026-11-12 01:33:06   mem step 32%
+2026-11-12 01:33:06   mem step 47%
+2026-11-12 01:33:06   mem step 64%
+2026-11-12 01:33:06 END mem_ramp
+2026-11-12 01:42:31 START disk_io 296MB
+2026-11-12 01:43:46 END disk_io
+2026-11-12 01:51:14 START backup
+2026-11-12 01:54:57 END backup
+2026-11-12 02:00:18 START backup
+2026-11-12 02:02:57 END backup
+2026-11-12 02:10:14 START backup
+2026-11-12 02:13:40 END backup
+2026-11-12 02:23:47 START burst
+2026-11-12 02:23:47 END burst
+2026-11-12 02:30:37 START mem_ramp
+2026-11-12 02:30:38   mem step 27%
+2026-11-12 02:30:38   mem step 45%
+2026-11-12 02:30:38   mem step 56%
+2026-11-12 02:30:38   mem step 64%
+2026-11-12 02:30:38 END mem_ramp
+2026-11-12 02:38:26 START web_traffic c=4 228s
+2026-11-12 02:42:15 END web_traffic
+2026-11-12 02:47:44 START burst
+2026-11-12 02:47:44 END burst
+2026-11-12 02:54:47 START leak
+2026-11-12 03:03:48 END leak
+2026-11-12 03:11:23 START disk_io 761MB
+2026-11-12 03:12:54 END disk_io
+2026-11-12 03:23:22 START mem_ramp
+2026-11-12 03:23:22   mem step 15%
+2026-11-12 03:23:23   mem step 33%
+2026-11-12 03:23:23   mem step 50%
+2026-11-12 03:23:23   mem step 70%
+2026-11-12 03:23:23 END mem_ramp
+2026-11-12 03:29:59 START cpu_ramp
+2026-11-12 03:29:59   cpu step 16%
+2026-11-12 03:30:00   cpu step 40%
+2026-11-12 03:30:00 END cpu_ramp
+2026-11-12 03:41:05 START web_traffic c=2 196s
+2026-11-12 03:44:21 END web_traffic
+2026-11-12 03:49:35 START mem_ramp
+2026-11-12 03:49:35   mem step 15%
+2026-11-12 03:49:36   mem step 24%
+2026-11-12 03:49:36   mem step 38%
+2026-11-12 03:49:36 END mem_ramp
+2026-11-12 03:58:25 START web_traffic c=2 121s
+2026-11-12 04:00:27 END web_traffic
+2026-11-12 04:10:01 START web_traffic c=1 227s
+2026-11-12 04:13:49 END web_traffic
+2026-11-12 04:21:06 START web_traffic c=1 165s
+2026-11-12 04:23:51 END web_traffic
+2026-11-12 04:32:20 START web_traffic c=3 201s
+2026-11-12 04:35:42 END web_traffic
+2026-11-12 04:42:46 START leak
+2026-11-12 04:49:49 END leak
+2026-11-12 04:59:12 START leak
+2026-11-12 05:06:56 END leak
+2026-11-12 05:15:10 START cpu_ramp
+2026-11-12 05:15:10   cpu step 15%
+2026-11-12 05:15:11   cpu step 29%
+2026-11-12 05:15:11   cpu step 50%
+2026-11-12 05:15:11   cpu step 68%
+2026-11-12 05:15:12 END cpu_ramp
+2026-11-12 05:20:56 START leak
+2026-11-12 05:28:02 END leak
+2026-11-12 05:33:04 START web_traffic c=3 206s
+2026-11-12 05:36:30 END web_traffic
+2026-11-12 05:42:34 START cpu_ramp
+2026-11-12 05:42:34   cpu step 36%
+2026-11-12 05:42:35   cpu step 66%
+2026-11-12 05:42:35   cpu step 94%
+2026-11-12 05:42:35   cpu step 100%
+2026-11-12 05:42:35 END cpu_ramp
+2026-11-12 05:49:37 START cpu_ramp
+2026-11-12 05:49:37   cpu step 17%
+2026-11-12 05:49:37   cpu step 32%
+2026-11-12 05:49:37 END cpu_ramp
+2026-11-12 05:56:34 START web_traffic c=1 210s
+2026-11-12 06:00:04 END web_traffic
+2026-11-12 06:09:43 START disk_io 705MB
+2026-11-12 06:11:25 END disk_io
+2026-11-12 06:23:19 START mem_ramp
+2026-11-12 06:23:19   mem step 16%
+2026-11-12 06:23:19   mem step 32%
+2026-11-12 06:23:19 END mem_ramp
+2026-11-12 06:35:08 START web_traffic c=2 149s
+2026-11-12 06:37:37 END web_traffic
+2026-11-12 06:45:15 START mem_ramp
+2026-11-12 06:45:15   mem step 26%
+2026-11-12 06:45:15   mem step 40%
+2026-11-12 06:45:15 END mem_ramp
+2026-11-12 06:51:49 START web_traffic c=2 177s
+2026-11-12 06:54:46 END web_traffic
+2026-11-12 07:03:47 START backup
+2026-11-12 07:07:29 END backup
+2026-11-12 07:18:10 START backup
+2026-11-12 07:21:44 END backup
+2026-11-12 07:29:18 START web_traffic c=2 218s
+2026-11-12 07:32:56 END web_traffic
+2026-11-12 07:41:49 START cpu_ramp
+2026-11-12 07:41:49   cpu step 40%
+2026-11-12 07:41:49   cpu step 70%
+2026-11-12 07:41:49 END cpu_ramp
+2026-11-12 07:52:00 START web_traffic c=1 205s
+2026-11-12 07:55:25 END web_traffic
+2026-11-12 08:06:21 START leak
+2026-11-12 08:12:29 END leak
+2026-11-12 08:20:08 START burst
+2026-11-12 08:20:08 END burst
+2026-11-12 08:31:07 START cpu_ramp
+2026-11-12 08:31:07   cpu step 28%
+2026-11-12 08:31:07   cpu step 49%
+2026-11-12 08:31:07   cpu step 59%
+2026-11-12 08:31:07 END cpu_ramp
+2026-11-12 08:40:54 START burst
+2026-11-12 08:40:55 END burst
+2026-11-12 08:49:43 START burst
+2026-11-12 08:49:43 END burst
+2026-11-12 08:57:39 START mixed cpu=76% mem=23%
+2026-11-12 08:57:39 END mixed
+2026-11-12 09:06:26 START mem_ramp
+2026-11-12 09:06:27   mem step 19%
+2026-11-12 09:06:27   mem step 38%
+2026-11-12 09:06:27   mem step 49%
+2026-11-12 09:06:27   mem step 61%
+2026-11-12 09:06:27 END mem_ramp
+2026-11-12 09:13:16 START mem_ramp
+2026-11-12 09:13:17   mem step 16%
+2026-11-12 09:13:17   mem step 27%
+2026-11-12 09:13:17   mem step 40%
+2026-11-12 09:13:17 END mem_ramp
+2026-11-12 09:18:30 START mem_ramp
+2026-11-12 09:18:30   mem step 30%
+2026-11-12 09:18:30   mem step 48%
+2026-11-12 09:18:30 END mem_ramp
+2026-11-12 09:28:11 START disk_io 383MB
+2026-11-12 09:30:18 END disk_io
+2026-11-12 09:39:04 START leak
+2026-11-12 09:47:03 END leak
+2026-11-12 09:54:01 START cpu_ramp
+2026-11-12 09:54:01   cpu step 36%
+2026-11-12 09:54:02   cpu step 64%
+2026-11-12 09:54:02 END cpu_ramp
+2026-11-12 10:04:53 START mem_ramp
+2026-11-12 10:04:53   mem step 23%
+2026-11-12 10:04:54   mem step 38%
+2026-11-12 10:04:54 END mem_ramp
+2026-11-12 10:11:58 START web_traffic c=2 184s
+2026-11-12 10:15:02 END web_traffic
+2026-11-12 10:23:06 START leak
+2026-11-12 10:29:13 END leak
+2026-11-12 10:40:54 START cpu_ramp
+2026-11-12 10:40:54   cpu step 37%
+2026-11-12 10:40:54   cpu step 55%
+2026-11-12 10:40:54   cpu step 82%
+2026-11-12 10:40:54   cpu step 97%
+2026-11-12 10:40:54 END cpu_ramp
+2026-11-12 10:47:09 START backup
+2026-11-12 10:49:54 END backup
+2026-11-12 10:55:28 START mixed cpu=93% mem=23%
+2026-11-12 10:55:29 END mixed
+2026-11-12 11:01:59 START mem_ramp
+2026-11-12 11:01:59   mem step 24%
+2026-11-12 11:01:59   mem step 38%
+2026-11-12 11:01:59 END mem_ramp
+2026-11-12 11:07:55 START web_traffic c=3 121s
+2026-11-12 11:09:56 END web_traffic
+2026-11-12 11:20:12 START cpu_ramp
+2026-11-12 11:20:13   cpu step 40%
+2026-11-12 11:20:13   cpu step 70%
+2026-11-12 11:20:13   cpu step 82%
+2026-11-12 11:20:13   cpu step 100%
+2026-11-12 11:20:14 END cpu_ramp
+2026-11-12 11:26:08 START mixed cpu=89% mem=36%
+2026-11-12 11:26:08 END mixed
+2026-11-12 11:33:30 START cpu_ramp
+2026-11-12 11:33:30   cpu step 29%
+2026-11-12 11:33:31   cpu step 55%
+2026-11-12 11:33:31   cpu step 75%
+2026-11-12 11:33:31   cpu step 94%
+2026-11-12 11:33:31 END cpu_ramp
+2026-11-12 11:40:03 START mem_ramp
+2026-11-12 11:40:03   mem step 18%
+2026-11-12 11:40:04   mem step 28%
+2026-11-12 11:40:04   mem step 42%
+2026-11-12 11:40:04 END mem_ramp
+2026-11-12 11:47:17 START leak
+2026-11-12 11:53:07 END leak
+2026-11-12 12:04:36 START leak
+2026-11-12 12:11:46 END leak
+2026-11-12 12:17:17 START burst
+2026-11-12 12:17:18 END burst
+2026-11-12 12:28:05 START cpu_ramp
+2026-11-12 12:28:05   cpu step 23%
+2026-11-12 12:28:06   cpu step 51%
+2026-11-12 12:28:06   cpu step 63%
+2026-11-12 12:28:06 END cpu_ramp
+2026-11-12 12:35:33 START mem_ramp
+2026-11-12 12:35:33   mem step 24%
+2026-11-12 12:35:34   mem step 36%
+2026-11-12 12:35:34   mem step 44%
+2026-11-12 12:35:34 END mem_ramp
+2026-11-12 12:41:23 START cpu_ramp
+2026-11-12 12:41:23   cpu step 17%
+2026-11-12 12:41:24   cpu step 38%
+2026-11-12 12:41:24   cpu step 48%
+2026-11-12 12:41:24 END cpu_ramp
+2026-11-12 12:51:25 START backup
+2026-11-12 12:54:15 END backup
+2026-11-12 12:59:57 START web_traffic c=3 224s
+2026-11-12 13:03:41 END web_traffic
+2026-11-12 13:11:21 START web_traffic c=2 214s
+2026-11-12 13:14:55 END web_traffic
+2026-11-12 13:22:21 START leak
+2026-11-12 13:31:24 END leak
+2026-11-12 13:41:23 START web_traffic c=3 163s
+2026-11-12 13:44:06 END web_traffic
+2026-11-12 13:50:36 START mem_ramp
+2026-11-12 13:50:36   mem step 15%
+2026-11-12 13:50:37   mem step 28%
+2026-11-12 13:50:37   mem step 38%
+2026-11-12 13:50:37   mem step 46%
+2026-11-12 13:50:37 END mem_ramp
+2026-11-12 13:57:24 START mem_ramp
+2026-11-12 13:57:24   mem step 24%
+2026-11-12 13:57:24   mem step 42%
+2026-11-12 13:57:24   mem step 58%
+2026-11-12 13:57:24 END mem_ramp
+2026-11-12 14:09:08 START mem_ramp
+2026-11-12 14:09:08   mem step 28%
+2026-11-12 14:09:08   mem step 43%
+2026-11-12 14:09:08   mem step 60%
+2026-11-12 14:09:08 END mem_ramp
+2026-11-12 14:19:29 START cpu_ramp
+2026-11-12 14:19:29   cpu step 15%
+2026-11-12 14:19:29   cpu step 43%
+2026-11-12 14:19:29   cpu step 59%
+2026-11-12 14:19:29   cpu step 86%
+2026-11-12 14:19:29 END cpu_ramp
+2026-11-12 14:25:28 START leak
+2026-11-12 14:33:39 END leak
+2026-11-12 14:39:26 START mixed cpu=84% mem=20%
+2026-11-12 14:39:27 END mixed
+2026-11-12 14:49:15 START mixed cpu=83% mem=40%
+2026-11-12 14:49:16 END mixed
+2026-11-12 14:57:55 START mixed cpu=68% mem=35%
+2026-11-12 14:57:55 END mixed
+2026-11-12 15:03:47 START cpu_ramp
+2026-11-12 15:03:47   cpu step 24%
+2026-11-12 15:03:48   cpu step 50%
+2026-11-12 15:03:48   cpu step 72%
+2026-11-12 15:03:48   cpu step 100%
+2026-11-12 15:03:48 END cpu_ramp
+2026-11-12 15:12:27 START web_traffic c=2 182s
+2026-11-12 15:15:29 END web_traffic
+2026-11-12 15:26:52 START web_traffic c=1 164s
+2026-11-12 15:29:36 END web_traffic
+2026-11-12 15:41:11 START disk_io 498MB
+2026-11-12 15:42:29 END disk_io
+2026-11-12 15:53:03 START mem_ramp
+2026-11-12 15:53:03   mem step 17%
+2026-11-12 15:53:03   mem step 35%
+2026-11-12 15:53:04   mem step 51%
+2026-11-12 15:53:04 END mem_ramp
+2026-11-12 16:02:42 START burst
+2026-11-12 16:02:42 END burst
+2026-11-12 16:08:20 START cpu_ramp
+2026-11-12 16:08:20   cpu step 22%
+2026-11-12 16:08:21   cpu step 41%
+2026-11-12 16:08:21   cpu step 51%
+2026-11-12 16:08:21   cpu step 76%
+2026-11-12 16:08:21 END cpu_ramp
+2026-11-12 16:14:49 START mem_ramp
+2026-11-12 16:14:49   mem step 27%
+2026-11-12 16:14:50   mem step 44%
+2026-11-12 16:14:50   mem step 61%
+2026-11-12 16:14:50 END mem_ramp
+2026-11-12 16:23:50 START web_traffic c=2 205s
+2026-11-12 16:27:15 END web_traffic
+2026-11-12 16:34:17 START mem_ramp
+2026-11-12 16:34:17   mem step 28%
+2026-11-12 16:34:18   mem step 42%
+2026-11-12 16:34:18 END mem_ramp
+2026-11-12 16:42:53 START mem_ramp
+2026-11-12 16:42:53   mem step 28%
+2026-11-12 16:42:54   mem step 47%
+2026-11-12 16:42:54   mem step 57%
+2026-11-12 16:42:54 END mem_ramp
+2026-11-12 16:53:09 START cpu_ramp
+2026-11-12 16:53:09   cpu step 15%
+2026-11-12 16:53:10   cpu step 30%
+2026-11-12 16:53:10 END cpu_ramp
+2026-11-12 17:04:52 START web_traffic c=2 129s
+2026-11-12 17:07:01 END web_traffic
+2026-11-12 17:16:05 START mixed cpu=94% mem=37%
+2026-11-12 17:16:05 END mixed
+2026-11-12 17:26:22 START backup
+2026-11-12 17:29:39 END backup
+2026-11-12 17:40:39 START burst
+2026-11-12 17:40:40 END burst
+2026-11-12 17:48:11 START mixed cpu=67% mem=38%
+2026-11-12 17:48:11 END mixed
+2026-11-12 17:57:06 START web_traffic c=2 160s
+2026-11-12 17:59:46 END web_traffic
+2026-11-12 18:06:15 START cpu_ramp
+2026-11-12 18:06:15   cpu step 35%
+2026-11-12 18:06:15   cpu step 52%
+2026-11-12 18:06:15   cpu step 66%
+2026-11-12 18:06:15 END cpu_ramp
+2026-11-12 18:16:42 START burst
+2026-11-12 18:16:42 END burst
+2026-11-12 18:22:10 START web_traffic c=4 146s
+2026-11-12 18:24:36 END web_traffic
+2026-11-12 18:31:12 START mem_ramp
+2026-11-12 18:31:12   mem step 16%
+2026-11-12 18:31:13   mem step 32%
+2026-11-12 18:31:13   mem step 48%
+2026-11-12 18:31:13   mem step 64%
+2026-11-12 18:31:13 END mem_ramp
+2026-11-12 18:37:40 START leak
+2026-11-12 18:45:42 END leak
+2026-11-12 18:52:22 START leak
+2026-11-12 19:00:24 END leak
+2026-11-12 19:07:08 START burst
+2026-11-12 19:07:08 END burst
+2026-11-12 19:17:12 START cpu_ramp
+2026-11-12 19:17:12   cpu step 24%
+2026-11-12 19:17:12   cpu step 54%
+2026-11-12 19:17:12 END cpu_ramp
+2026-11-12 19:27:10 START mixed cpu=81% mem=40%
+2026-11-12 19:27:11 END mixed
+2026-11-12 19:35:19 START cpu_ramp
+2026-11-12 19:35:19   cpu step 16%
+2026-11-12 19:35:20   cpu step 37%
+2026-11-12 19:35:20   cpu step 53%
+2026-11-12 19:35:20   cpu step 76%
+2026-11-12 19:35:20 END cpu_ramp
+2026-11-12 19:42:41 START leak
+2026-11-12 19:50:37 END leak
+2026-11-12 20:01:36 START disk_io 532MB
+2026-11-12 20:02:56 END disk_io
+2026-11-12 20:12:06 START mem_ramp
+2026-11-12 20:12:06   mem step 25%
+2026-11-12 20:12:07   mem step 35%
+2026-11-12 20:12:09 END mem_ramp
+2026-11-12 20:17:37 START cpu_ramp
+2026-11-12 20:17:38   cpu step 20%
+2026-11-12 20:17:38   cpu step 48%
+2026-11-12 20:17:38 END cpu_ramp
+2026-11-12 20:23:07 START cpu_ramp
+2026-11-12 20:23:07   cpu step 36%
+2026-11-12 20:23:08   cpu step 62%
+2026-11-12 20:23:08 END cpu_ramp
+2026-11-12 20:29:23 START web_traffic c=2 219s
+2026-11-12 20:33:03 END web_traffic
+2026-11-12 20:38:33 START cpu_ramp
+2026-11-12 20:38:33   cpu step 21%
+2026-11-12 20:38:34   cpu step 45%
+2026-11-12 20:38:34   cpu step 75%
+2026-11-12 20:38:34   cpu step 100%
+2026-11-12 20:38:34 END cpu_ramp
+2026-11-12 20:44:44 START disk_io 444MB
+2026-11-12 20:46:22 END disk_io
+2026-11-12 20:56:16 START cpu_ramp
+2026-11-12 20:56:17   cpu step 25%
+2026-11-12 20:56:17   cpu step 35%
+2026-11-12 20:56:17   cpu step 54%
+2026-11-12 20:56:17 END cpu_ramp
+2026-11-12 21:01:34 START cpu_ramp
+2026-11-12 21:01:34   cpu step 30%
+2026-11-12 21:01:35   cpu step 40%
+2026-11-12 21:01:35 END cpu_ramp
+2026-11-12 21:07:08 START mixed cpu=68% mem=20%
+2026-11-12 21:07:09 END mixed
+2026-11-12 21:17:33 START backup
+2026-11-12 21:20:27 END backup
+2026-11-12 21:27:13 START mixed cpu=88% mem=33%
+2026-11-12 21:27:14 END mixed
+2026-11-12 21:38:12 START cpu_ramp
+2026-11-12 21:38:12   cpu step 16%
+2026-11-12 21:38:13   cpu step 41%
+2026-11-12 21:38:13   cpu step 54%
+2026-11-12 21:38:13 END cpu_ramp
+2026-11-12 21:43:27 START mem_ramp
+2026-11-12 21:43:27   mem step 20%
+2026-11-12 21:43:27   mem step 34%
+2026-11-12 21:43:28   mem step 49%
+2026-11-12 21:43:28   mem step 61%
+2026-11-12 21:43:28 END mem_ramp
+2026-11-12 21:48:54 START mem_ramp
+2026-11-12 21:48:54   mem step 25%
+2026-11-12 21:48:54   mem step 44%
+2026-11-12 21:48:55   mem step 62%
+2026-11-12 21:48:55 END mem_ramp
+2026-11-12 21:55:20 START web_traffic c=3 211s
+2026-11-12 21:58:51 END web_traffic
+2026-11-12 22:05:21 START disk_io 651MB
+2026-11-12 22:07:28 END disk_io
+2026-11-12 22:16:01 START burst
+2026-11-12 22:16:02 END burst
+2026-11-12 22:23:51 START leak
+2026-11-12 22:32:49 END leak
+2026-11-12 22:38:52 START burst
+2026-11-12 22:38:52 END burst
+2026-11-12 22:49:08 START web_traffic c=4 215s
+2026-11-12 22:52:43 END web_traffic
+2026-11-12 22:57:47 START cpu_ramp
+2026-11-12 22:57:47   cpu step 21%
+2026-11-12 22:57:47   cpu step 46%
+2026-11-12 22:57:47   cpu step 57%
+2026-11-12 22:57:48 END cpu_ramp
+2026-11-12 23:04:13 START mixed cpu=64% mem=37%
+2026-11-12 23:04:13 END mixed
+2026-11-12 23:11:25 START burst
+2026-11-12 23:11:25 END burst
+2026-11-12 23:19:09 START leak
+2026-11-12 23:27:10 END leak
+2026-11-12 23:34:14 START leak
+2026-11-12 23:42:48 END leak
+2026-11-12 23:50:55 START leak
+2026-11-12 23:57:28 END leak
+2026-11-13 00:06:19 START burst
+2026-11-13 00:06:19 END burst
+2026-11-13 00:15:37 START leak
+2026-11-13 00:22:16 END leak
+2026-11-13 00:29:37 START leak
+2026-11-13 00:37:20 END leak
+2026-11-13 00:45:40 START mem_ramp
+2026-11-13 00:45:40   mem step 17%
+2026-11-13 00:45:40   mem step 30%
+2026-11-13 00:45:40   mem step 39%
+2026-11-13 00:45:40 END mem_ramp
+2026-11-13 00:57:25 START web_traffic c=4 230s
+2026-11-13 01:01:15 END web_traffic
+2026-11-13 01:12:58 START web_traffic c=3 236s
+2026-11-13 01:16:55 END web_traffic
+2026-11-13 01:23:33 START backup
+2026-11-13 01:26:05 END backup
+2026-11-13 01:34:20 START mixed cpu=76% mem=39%
+2026-11-13 01:34:21 END mixed
+2026-11-13 01:45:44 START disk_io 703MB
+2026-11-13 01:47:23 END disk_io
+2026-11-13 01:53:50 START burst
+2026-11-13 01:53:50 END burst
+2026-11-13 02:00:22 START leak
+2026-11-13 02:08:34 END leak
+2026-11-13 02:16:37 START mem_ramp
+2026-11-13 02:16:37   mem step 19%
+2026-11-13 02:16:37   mem step 31%
+2026-11-13 02:16:37   mem step 49%
+2026-11-13 02:16:38   mem step 57%
+2026-11-13 02:16:38 END mem_ramp
+2026-11-13 02:23:03 START leak
+2026-11-13 02:30:03 END leak
+2026-11-13 02:36:30 START backup
+2026-11-13 02:39:15 END backup
+2026-11-13 02:44:53 START cpu_ramp
+2026-11-13 02:44:53   cpu step 25%
+2026-11-13 02:44:54   cpu step 48%
+2026-11-13 02:44:54   cpu step 67%
+2026-11-13 02:44:54   cpu step 83%
+2026-11-13 02:44:54 END cpu_ramp
+2026-11-13 02:55:43 START cpu_ramp
+2026-11-13 02:55:43   cpu step 18%
+2026-11-13 02:55:44   cpu step 30%
+2026-11-13 02:55:44   cpu step 52%
+2026-11-13 02:55:44 END cpu_ramp
+2026-11-13 03:04:34 START cpu_ramp
+2026-11-13 03:04:34   cpu step 29%
+2026-11-13 03:04:35   cpu step 41%
+2026-11-13 03:04:35 END cpu_ramp
+2026-11-13 03:09:51 START leak
+2026-11-13 03:20:31 END leak
+2026-11-13 03:28:31 START cpu_ramp
+2026-11-13 03:28:31   cpu step 23%
+2026-11-13 03:28:32   cpu step 50%
+2026-11-13 03:28:32   cpu step 64%
+2026-11-13 03:28:32   cpu step 85%
+2026-11-13 03:28:32 END cpu_ramp
+2026-11-13 03:35:35 START backup
+2026-11-13 03:39:25 END backup
+2026-11-13 03:50:03 START backup
+2026-11-13 03:53:35 END backup
+2026-11-13 03:59:57 START mixed cpu=87% mem=26%
+2026-11-13 03:59:57 END mixed
+2026-11-13 04:11:49 START mem_ramp
+2026-11-13 04:11:49   mem step 28%
+2026-11-13 04:11:50   mem step 41%
+2026-11-13 04:11:50   mem step 60%
+2026-11-13 04:11:50 END mem_ramp
+2026-11-13 04:17:21 START mem_ramp
+2026-11-13 04:17:21   mem step 15%
+2026-11-13 04:17:22   mem step 27%
+2026-11-13 04:17:22   mem step 41%
+2026-11-13 04:17:22 END mem_ramp
+2026-11-13 04:27:39 START mem_ramp
+2026-11-13 04:27:40   mem step 17%
+2026-11-13 04:27:40   mem step 28%
+2026-11-13 04:27:40   mem step 46%
+2026-11-13 04:27:40 END mem_ramp
+2026-11-13 04:35:20 START web_traffic c=2 207s
+2026-11-13 04:38:48 END web_traffic
+2026-11-13 04:50:33 START mem_ramp
+2026-11-13 04:50:33   mem step 28%
+2026-11-13 04:50:33   mem step 40%
+2026-11-13 04:50:34   mem step 60%
+2026-11-13 04:50:34   mem step 70%
+2026-11-13 04:50:34 END mem_ramp
+2026-11-13 04:59:22 START disk_io 393MB
+2026-11-13 05:01:03 END disk_io
+2026-11-13 05:11:01 START mem_ramp
+2026-11-13 05:11:01   mem step 28%
+2026-11-13 05:11:01   mem step 46%
+2026-11-13 05:11:01   mem step 57%
+2026-11-13 05:11:01 END mem_ramp
+2026-11-13 05:19:37 START mixed cpu=94% mem=39%
+2026-11-13 05:19:37 END mixed
+2026-11-13 05:28:46 START mixed cpu=69% mem=21%
+2026-11-13 05:28:47 END mixed
+2026-11-13 05:33:59 START mem_ramp
+2026-11-13 05:33:59   mem step 21%
+2026-11-13 05:34:00   mem step 31%
+2026-11-13 05:34:00 END mem_ramp
+2026-11-13 05:42:50 START cpu_ramp
+2026-11-13 05:42:50   cpu step 15%
+2026-11-13 05:42:51   cpu step 28%
+2026-11-13 05:42:51   cpu step 53%
+2026-11-13 05:42:51   cpu step 71%
+2026-11-13 05:42:51 END cpu_ramp
+2026-11-13 05:48:54 START mem_ramp
+2026-11-13 05:48:54   mem step 17%
+2026-11-13 05:48:54   mem step 33%
+2026-11-13 05:48:54   mem step 52%
+2026-11-13 05:48:54 END mem_ramp
+2026-11-13 05:58:40 START leak
+2026-11-13 06:07:49 END leak
+2026-11-13 06:17:02 START web_traffic c=3 135s
+2026-11-13 06:19:17 END web_traffic
+2026-11-13 06:28:09 START mem_ramp
+2026-11-13 06:28:09   mem step 20%
+2026-11-13 06:28:10   mem step 39%
+2026-11-13 06:28:10   mem step 58%
+2026-11-13 06:28:10 END mem_ramp
+2026-11-13 06:36:06 START mem_ramp
+2026-11-13 06:36:07   mem step 22%
+2026-11-13 06:36:07   mem step 41%
+2026-11-13 06:36:07 END mem_ramp
+2026-11-13 06:42:21 START cpu_ramp
+2026-11-13 06:42:21   cpu step 34%
+2026-11-13 06:42:22   cpu step 48%
+2026-11-13 06:42:22   cpu step 71%
+2026-11-13 06:42:22   cpu step 94%
+2026-11-13 06:42:22 END cpu_ramp
+2026-11-13 06:52:14 START leak
+2026-11-13 07:01:18 END leak
+2026-11-13 07:08:31 START leak
+2026-11-13 07:16:38 END leak
+2026-11-13 07:23:32 START mem_ramp
+2026-11-13 07:23:32   mem step 27%
+2026-11-13 07:23:32   mem step 40%
+2026-11-13 07:23:32   mem step 49%
+2026-11-13 07:23:32 END mem_ramp
+2026-11-13 07:32:46 START backup
+2026-11-13 07:35:26 END backup
+2026-11-13 07:46:50 START backup
+2026-11-13 07:50:13 END backup
+2026-11-13 07:58:34 START cpu_ramp
+2026-11-13 07:58:34   cpu step 35%
+2026-11-13 07:58:34   cpu step 61%
+2026-11-13 07:58:34 END cpu_ramp
+2026-11-13 08:05:16 START web_traffic c=2 130s
+2026-11-13 08:07:26 END web_traffic
+2026-11-13 08:15:23 START cpu_ramp
+2026-11-13 08:15:23   cpu step 33%
+2026-11-13 08:15:24   cpu step 44%
+2026-11-13 08:15:24   cpu step 55%
+2026-11-13 08:15:24   cpu step 66%
+2026-11-13 08:15:24 END cpu_ramp
+2026-11-13 08:25:09 START backup
+2026-11-13 08:28:15 END backup
+2026-11-13 08:38:36 START disk_io 707MB
+2026-11-13 08:40:12 END disk_io
+2026-11-13 08:50:04 START disk_io 377MB
+2026-11-13 08:51:34 END disk_io
+2026-11-13 09:00:36 START web_traffic c=1 220s
+2026-11-13 09:04:16 END web_traffic
+2026-11-13 09:12:49 START burst
+2026-11-13 09:12:50 END burst
+2026-11-13 09:20:13 START burst
+2026-11-13 09:20:14 END burst
+2026-11-13 09:30:25 START leak
+2026-11-13 09:36:25 END leak
+2026-11-13 09:48:25 START leak
+2026-11-13 09:57:27 END leak
+2026-11-13 10:07:26 START web_traffic c=1 143s
+2026-11-13 10:09:49 END web_traffic
+2026-11-13 10:17:28 START disk_io 707MB
+2026-11-13 10:18:51 END disk_io
+2026-11-13 10:26:17 START disk_io 457MB
+2026-11-13 10:27:25 END disk_io
+2026-11-13 10:35:59 START mem_ramp
+2026-11-13 10:35:59   mem step 23%
+2026-11-13 10:36:00   mem step 31%
+2026-11-13 10:36:00   mem step 42%
+2026-11-13 10:36:00 END mem_ramp
+2026-11-13 10:46:10 START cpu_ramp
+2026-11-13 10:46:10   cpu step 23%
+2026-11-13 10:46:10   cpu step 47%
+2026-11-13 10:46:10   cpu step 74%
+2026-11-13 10:46:10   cpu step 100%
+2026-11-13 10:46:10 END cpu_ramp
+2026-11-13 10:54:04 START backup
+2026-11-13 10:57:21 END backup
+2026-11-13 11:06:03 START mem_ramp
+2026-11-13 11:06:03   mem step 16%
+2026-11-13 11:06:04   mem step 33%
+2026-11-13 11:06:04   mem step 49%
+2026-11-13 11:06:04 END mem_ramp
+2026-11-13 11:14:02 START web_traffic c=4 133s
+2026-11-13 11:16:15 END web_traffic
+2026-11-13 11:21:33 START leak
+2026-11-13 11:29:47 END leak
+2026-11-13 11:38:24 START cpu_ramp
+2026-11-13 11:38:24   cpu step 21%
+2026-11-13 11:38:24   cpu step 50%
+2026-11-13 11:38:24   cpu step 78%
+2026-11-13 11:38:24   cpu step 88%
+2026-11-13 11:38:24 END cpu_ramp
+2026-11-13 11:48:14 START cpu_ramp
+2026-11-13 11:48:14   cpu step 15%
+2026-11-13 11:48:14   cpu step 25%
+2026-11-13 11:48:14   cpu step 36%
+2026-11-13 11:48:15 END cpu_ramp
+2026-11-13 11:56:29 START web_traffic c=2 220s
+2026-11-13 12:00:09 END web_traffic
+2026-11-13 12:07:16 START mixed cpu=88% mem=31%
+2026-11-13 12:07:17 END mixed
+2026-11-13 12:13:08 START burst
+2026-11-13 12:13:08 END burst
+2026-11-13 12:22:05 START web_traffic c=3 191s
+2026-11-13 12:25:17 END web_traffic
+2026-11-13 12:33:58 START web_traffic c=4 204s
+2026-11-13 12:37:22 END web_traffic
+2026-11-13 12:44:44 START cpu_ramp
+2026-11-13 12:44:44   cpu step 31%
+2026-11-13 12:44:45   cpu step 58%
+2026-11-13 12:44:45 END cpu_ramp
+2026-11-13 12:52:34 START leak
+2026-11-13 13:01:34 END leak
+2026-11-13 13:07:17 START leak
+2026-11-13 13:16:30 END leak
+2026-11-13 13:26:36 START cpu_ramp
+2026-11-13 13:26:36   cpu step 18%
+2026-11-13 13:26:36   cpu step 40%
+2026-11-13 13:26:36   cpu step 62%
+2026-11-13 13:26:36 END cpu_ramp
+2026-11-13 13:33:40 START leak
+2026-11-13 13:40:36 END leak
+2026-11-13 13:46:57 START mixed cpu=69% mem=27%
+2026-11-13 13:46:58 END mixed
+2026-11-13 13:54:18 START mem_ramp
+2026-11-13 13:54:18   mem step 16%
+2026-11-13 13:54:18   mem step 33%
+2026-11-13 13:54:19   mem step 48%
+2026-11-13 13:54:19 END mem_ramp
+2026-11-13 14:02:59 START mem_ramp
+2026-11-13 14:02:59   mem step 30%
+2026-11-13 14:02:59   mem step 46%
+2026-11-13 14:02:59   mem step 60%
+2026-11-13 14:02:59 END mem_ramp
+2026-11-13 14:11:45 START cpu_ramp
+2026-11-13 14:11:46   cpu step 21%
+2026-11-13 14:11:46   cpu step 48%
+2026-11-13 14:11:46   cpu step 68%
+2026-11-13 14:11:46 END cpu_ramp
+2026-11-13 14:19:42 START backup
+2026-11-13 14:22:44 END backup
+2026-11-13 14:29:40 START mem_ramp
+2026-11-13 14:29:41   mem step 29%
+2026-11-13 14:29:41   mem step 48%
+2026-11-13 14:29:41   mem step 58%
+2026-11-13 14:29:41   mem step 70%
+2026-11-13 14:29:41 END mem_ramp
+2026-11-13 14:41:17 START leak
+2026-11-13 14:49:09 END leak
+2026-11-13 15:00:52 START web_traffic c=1 132s
+2026-11-13 15:03:05 END web_traffic
+2026-11-13 15:14:08 START mem_ramp
+2026-11-13 15:14:08   mem step 17%
+2026-11-13 15:14:08   mem step 34%
+2026-11-13 15:14:08   mem step 48%
+2026-11-13 15:14:09   mem step 56%
+2026-11-13 15:14:09 END mem_ramp
+2026-11-13 15:20:00 START backup
+2026-11-13 15:22:12 END backup
+2026-11-13 15:27:29 START mixed cpu=94% mem=27%
+2026-11-13 15:27:29 END mixed
+2026-11-13 15:36:39 START backup
+2026-11-13 15:39:57 END backup
+2026-11-13 15:49:28 START mixed cpu=91% mem=36%
+2026-11-13 15:49:28 END mixed
+2026-11-13 15:55:07 START mem_ramp
+2026-11-13 15:55:07   mem step 28%
+2026-11-13 15:55:07   mem step 39%
+2026-11-13 15:55:07   mem step 56%
+2026-11-13 15:55:07 END mem_ramp
+2026-11-13 16:01:22 START disk_io 514MB
+2026-11-13 16:02:26 END disk_io
+2026-11-13 16:07:43 START backup
+2026-11-13 16:11:14 END backup
+2026-11-13 16:23:10 START leak
+2026-11-13 16:32:14 END leak
+2026-11-13 16:42:26 START cpu_ramp
+2026-11-13 16:42:26   cpu step 19%
+2026-11-13 16:42:26   cpu step 37%
+2026-11-13 16:42:26   cpu step 57%
+2026-11-13 16:42:27   cpu step 73%
+2026-11-13 16:42:27 END cpu_ramp
+2026-11-13 16:53:04 START mixed cpu=71% mem=30%
+2026-11-13 16:53:04 END mixed
+2026-11-13 17:01:24 START leak
+2026-11-13 17:08:30 END leak
+2026-11-13 17:18:45 START mixed cpu=94% mem=40%
+2026-11-13 17:18:45 END mixed
+2026-11-13 17:28:14 START web_traffic c=3 193s
+2026-11-13 17:31:27 END web_traffic
+2026-11-13 17:40:15 START cpu_ramp
+2026-11-13 17:40:15   cpu step 23%
+2026-11-13 17:40:16   cpu step 42%
+2026-11-13 17:40:16   cpu step 65%
+2026-11-13 17:40:16   cpu step 86%
+2026-11-13 17:40:16 END cpu_ramp
+2026-11-13 17:49:49 START burst
+2026-11-13 17:49:49 END burst
+2026-11-13 17:58:50 START web_traffic c=3 194s
+2026-11-13 18:02:04 END web_traffic
+2026-11-13 18:08:44 START cpu_ramp
+2026-11-13 18:08:44   cpu step 16%
+2026-11-13 18:08:44   cpu step 37%
+2026-11-13 18:08:45 END cpu_ramp
+2026-11-13 18:17:38 START web_traffic c=1 198s
+2026-11-13 18:20:56 END web_traffic
+2026-11-13 18:30:38 START mem_ramp
+2026-11-13 18:30:38   mem step 19%
+2026-11-13 18:30:38   mem step 28%
+2026-11-13 18:30:38   mem step 41%
+2026-11-13 18:30:39 END mem_ramp
+2026-11-13 18:40:34 START backup
+2026-11-13 18:43:04 END backup
+2026-11-13 18:54:21 START web_traffic c=3 169s
+2026-11-13 18:57:10 END web_traffic
+2026-11-13 19:05:58 START cpu_ramp
+2026-11-13 19:05:58   cpu step 35%
+2026-11-13 19:05:59   cpu step 53%
+2026-11-13 19:05:59   cpu step 82%
+2026-11-13 19:05:59   cpu step 100%
+2026-11-13 19:05:59 END cpu_ramp
+2026-11-13 19:13:47 START web_traffic c=3 226s
+2026-11-13 19:17:33 END web_traffic
+2026-11-13 19:22:41 START cpu_ramp
+2026-11-13 19:22:41   cpu step 26%
+2026-11-13 19:22:41   cpu step 38%
+2026-11-13 19:22:41   cpu step 61%
+2026-11-13 19:22:41 END cpu_ramp
+2026-11-13 19:29:23 START web_traffic c=2 236s
+2026-11-13 19:33:20 END web_traffic
+2026-11-13 19:44:43 START web_traffic c=2 233s
+2026-11-13 19:48:36 END web_traffic
+2026-11-13 19:54:35 START cpu_ramp
+2026-11-13 19:54:35   cpu step 21%
+2026-11-13 19:54:35   cpu step 37%
+2026-11-13 19:54:35   cpu step 59%
+2026-11-13 19:54:35   cpu step 85%
+2026-11-13 19:54:36 END cpu_ramp
+2026-11-13 20:04:06 START cpu_ramp
+2026-11-13 20:04:06   cpu step 40%
+2026-11-13 20:04:06   cpu step 55%
+2026-11-13 20:04:06   cpu step 80%
+2026-11-13 20:04:06   cpu step 96%
+2026-11-13 20:04:06 END cpu_ramp
+2026-11-13 20:11:53 START web_traffic c=1 217s
+2026-11-13 20:15:30 END web_traffic
+2026-11-13 20:24:41 START burst
+2026-11-13 20:24:41 END burst
+2026-11-13 20:32:53 START leak
+2026-11-13 20:41:36 END leak
+2026-11-13 20:50:50 START web_traffic c=3 206s
+2026-11-13 20:54:16 END web_traffic
+2026-11-13 21:05:31 START web_traffic c=4 121s
+2026-11-13 21:07:32 END web_traffic
+2026-11-13 21:14:57 START cpu_ramp
+2026-11-13 21:14:57   cpu step 26%
+2026-11-13 21:14:58   cpu step 38%
+2026-11-13 21:14:58   cpu step 64%
+2026-11-13 21:14:58 END cpu_ramp
+2026-11-13 21:22:35 START web_traffic c=4 150s
+2026-11-13 21:25:05 END web_traffic
+2026-11-13 21:32:23 START disk_io 523MB
+2026-11-13 21:33:45 END disk_io
+2026-11-13 21:44:19 START backup
+2026-11-13 21:47:51 END backup
+2026-11-13 21:53:20 START web_traffic c=3 176s
+2026-11-13 21:56:16 END web_traffic
+2026-11-13 22:03:06 START web_traffic c=3 159s
+2026-11-13 22:05:45 END web_traffic
+2026-11-13 22:13:09 START cpu_ramp
+2026-11-13 22:13:10   cpu step 24%
+2026-11-13 22:13:10   cpu step 52%
+2026-11-13 22:13:11   cpu step 64%
+2026-11-13 22:13:11 END cpu_ramp
+2026-11-13 22:19:15 START mixed cpu=79% mem=31%
+2026-11-13 22:19:15 END mixed
+2026-11-13 22:30:35 START cpu_ramp
+2026-11-13 22:30:35   cpu step 19%
+2026-11-13 22:30:36   cpu step 39%
+2026-11-13 22:30:36   cpu step 59%
+2026-11-13 22:30:36   cpu step 79%
+2026-11-13 22:30:36 END cpu_ramp
+2026-11-13 22:39:46 START burst
+2026-11-13 22:39:46 END burst
+2026-11-13 22:48:48 START backup
+2026-11-13 22:51:07 END backup
+2026-11-13 22:59:34 START mem_ramp
+2026-11-13 22:59:34   mem step 22%
+2026-11-13 22:59:34   mem step 41%
+2026-11-13 22:59:34 END mem_ramp
+2026-11-13 23:10:36 START leak
+2026-11-13 23:16:43 END leak
+2026-11-13 23:24:27 START web_traffic c=3 178s
+2026-11-13 23:27:26 END web_traffic
+2026-11-13 23:39:17 START leak
+2026-11-13 23:48:18 END leak
+2026-11-13 23:56:19 START backup
+2026-11-14 00:00:01 END backup
+2026-11-14 00:11:22 START mixed cpu=89% mem=36%
+2026-11-14 00:11:22 END mixed
+2026-11-14 00:16:44 START backup
+2026-11-14 00:20:43 END backup
+2026-11-14 00:26:44 START leak
+2026-11-14 00:35:33 END leak
+2026-11-14 00:46:14 START disk_io 466MB
+2026-11-14 00:48:11 END disk_io
+2026-11-14 00:55:52 START web_traffic c=3 160s
+2026-11-14 00:58:32 END web_traffic
+2026-11-14 01:07:15 START web_traffic c=4 158s
+2026-11-14 01:09:53 END web_traffic
+2026-11-14 01:17:17 START cpu_ramp
+2026-11-14 01:17:17   cpu step 21%
+2026-11-14 01:17:17   cpu step 33%
+2026-11-14 01:17:17   cpu step 51%
+2026-11-14 01:17:18   cpu step 71%
+2026-11-14 01:17:18 END cpu_ramp
+2026-11-14 01:28:16 START mem_ramp
+2026-11-14 01:28:16   mem step 28%
+2026-11-14 01:28:16   mem step 40%
+2026-11-14 01:28:16 END mem_ramp
+2026-11-14 01:39:40 START burst
+2026-11-14 01:39:40 END burst
+2026-11-14 01:47:01 START burst
+2026-11-14 01:47:01 END burst
+2026-11-14 01:57:24 START web_traffic c=1 166s
+2026-11-14 02:00:10 END web_traffic
+2026-11-14 02:09:25 START leak
+2026-11-14 02:18:18 END leak
+2026-11-14 02:29:38 START burst
+2026-11-14 02:29:38 END burst
+2026-11-14 02:41:18 START mixed cpu=73% mem=37%
+2026-11-14 02:41:18 END mixed
+2026-11-14 02:48:02 START disk_io 526MB
+2026-11-14 02:49:38 END disk_io
+2026-11-14 03:01:01 START cpu_ramp
+2026-11-14 03:01:01   cpu step 30%
+2026-11-14 03:01:01   cpu step 58%
+2026-11-14 03:01:01 END cpu_ramp
+2026-11-14 03:12:18 START mem_ramp
+2026-11-14 03:12:19   mem step 15%
+2026-11-14 03:12:19   mem step 33%
+2026-11-14 03:12:19 END mem_ramp
+2026-11-14 03:23:42 START cpu_ramp
+2026-11-14 03:23:42   cpu step 23%
+2026-11-14 03:23:42   cpu step 46%
+2026-11-14 03:23:43   cpu step 72%
+2026-11-14 03:23:43   cpu step 87%
+2026-11-14 03:23:43 END cpu_ramp
+2026-11-14 03:34:51 START cpu_ramp
+2026-11-14 03:34:51   cpu step 26%
+2026-11-14 03:34:51   cpu step 43%
+2026-11-14 03:34:51 END cpu_ramp
+2026-11-14 03:43:35 START cpu_ramp
+2026-11-14 03:43:35   cpu step 19%
+2026-11-14 03:43:35   cpu step 40%
+2026-11-14 03:43:35 END cpu_ramp
+2026-11-14 03:53:46 START cpu_ramp
+2026-11-14 03:53:46   cpu step 35%
+2026-11-14 03:53:46   cpu step 54%
+2026-11-14 03:53:46 END cpu_ramp
+2026-11-14 04:01:18 START mem_ramp
+2026-11-14 04:01:18   mem step 29%
+2026-11-14 04:01:18   mem step 45%
+2026-11-14 04:01:19   mem step 54%
+2026-11-14 04:01:19 END mem_ramp
+2026-11-14 04:11:12 START web_traffic c=1 133s
+2026-11-14 04:13:25 END web_traffic
+2026-11-14 04:20:45 START web_traffic c=2 187s
+2026-11-14 04:23:52 END web_traffic
+2026-11-14 04:31:34 START mem_ramp
+2026-11-14 04:31:34   mem step 30%
+2026-11-14 04:31:34   mem step 47%
+2026-11-14 04:31:34   mem step 62%
+2026-11-14 04:31:34 END mem_ramp
+2026-11-14 04:39:21 START burst
+2026-11-14 04:39:21 END burst
+2026-11-14 04:46:59 START leak
+2026-11-14 04:54:48 END leak
+2026-11-14 05:04:53 START web_traffic c=3 229s
+2026-11-14 05:08:42 END web_traffic
+2026-11-14 05:19:18 START leak
+2026-11-14 05:26:56 END leak
+2026-11-14 05:37:46 START cpu_ramp
+2026-11-14 05:37:46   cpu step 20%
+2026-11-14 05:37:46   cpu step 31%
+2026-11-14 05:37:46 END cpu_ramp
+2026-11-14 05:43:01 START mem_ramp
+2026-11-14 05:43:01   mem step 17%
+2026-11-14 05:43:01   mem step 27%
+2026-11-14 05:43:01   mem step 43%
+2026-11-14 05:43:01 END mem_ramp
+2026-11-14 05:54:52 START leak
+2026-11-14 06:02:32 END leak
+2026-11-14 06:07:47 START mixed cpu=78% mem=35%
+2026-11-14 06:07:47 END mixed
+2026-11-14 06:16:50 START mixed cpu=77% mem=22%
+2026-11-14 06:16:50 END mixed
+2026-11-14 06:22:06 START leak
+2026-11-14 06:30:44 END leak
+2026-11-14 06:39:21 START web_traffic c=3 216s
+2026-11-14 06:42:57 END web_traffic
+2026-11-14 06:53:27 START backup
+2026-11-14 06:57:18 END backup
+2026-11-14 07:06:16 START leak
+2026-11-14 07:12:16 END leak
+2026-11-14 07:18:45 START web_traffic c=2 124s
+2026-11-14 07:20:49 END web_traffic
+2026-11-14 07:28:45 START backup
+2026-11-14 07:31:58 END backup
+2026-11-14 07:41:47 START leak
+2026-11-14 07:49:46 END leak
+2026-11-14 08:01:01 START mem_ramp
+2026-11-14 08:01:01   mem step 30%
+2026-11-14 08:01:02   mem step 48%
+2026-11-14 08:01:02   mem step 64%
+2026-11-14 08:01:02 END mem_ramp
+2026-11-14 08:10:07 START cpu_ramp
+2026-11-14 08:10:07   cpu step 22%
+2026-11-14 08:10:07   cpu step 47%
+2026-11-14 08:10:07   cpu step 66%
+2026-11-14 08:10:08   cpu step 85%
+2026-11-14 08:10:08 END cpu_ramp
+2026-11-14 08:16:55 START mem_ramp
+2026-11-14 08:16:55   mem step 23%
+2026-11-14 08:16:55   mem step 35%
+2026-11-14 08:16:55 END mem_ramp
+2026-11-14 08:24:26 START mem_ramp
+2026-11-14 08:24:26   mem step 20%
+2026-11-14 08:24:26   mem step 39%
+2026-11-14 08:24:27   mem step 58%
+2026-11-14 08:24:27   mem step 67%
+2026-11-14 08:24:27 END mem_ramp
+2026-11-14 08:33:57 START burst
+2026-11-14 08:33:57 END burst
+2026-11-14 08:44:15 START mem_ramp
+2026-11-14 08:44:15   mem step 21%
+2026-11-14 08:44:16   mem step 29%
+2026-11-14 08:44:16   mem step 49%
+2026-11-14 08:44:16   mem step 58%
+2026-11-14 08:44:16 END mem_ramp
+2026-11-14 08:50:14 START cpu_ramp
+2026-11-14 08:50:14   cpu step 32%
+2026-11-14 08:50:14   cpu step 61%
+2026-11-14 08:50:14   cpu step 74%
+2026-11-14 08:50:15 END cpu_ramp
+2026-11-14 08:57:23 START mem_ramp
+2026-11-14 08:57:23   mem step 26%
+2026-11-14 08:57:23   mem step 37%
+2026-11-14 08:57:23 END mem_ramp
+2026-11-14 09:05:05 START disk_io 376MB
+2026-11-14 09:06:42 END disk_io
+2026-11-14 09:18:42 START mem_ramp
+2026-11-14 09:18:42   mem step 24%
+2026-11-14 09:18:42   mem step 38%
+2026-11-14 09:18:42 END mem_ramp
+2026-11-14 09:30:19 START leak
+2026-11-14 09:36:01 END leak
+2026-11-14 09:44:48 START backup
+2026-11-14 09:47:45 END backup
+2026-11-14 09:53:12 START cpu_ramp
+2026-11-14 09:53:12   cpu step 37%
+2026-11-14 09:53:13   cpu step 55%
+2026-11-14 09:53:13   cpu step 69%
+2026-11-14 09:53:13   cpu step 80%
+2026-11-14 09:53:13 END cpu_ramp
+2026-11-14 10:01:06 START backup
+2026-11-14 10:04:14 END backup
+2026-11-14 10:14:07 START mixed cpu=94% mem=39%
+2026-11-14 10:14:07 END mixed
+2026-11-14 10:20:32 START web_traffic c=1 177s
+2026-11-14 10:23:29 END web_traffic
+2026-11-14 10:29:07 START leak
+2026-11-14 10:36:12 END leak
+2026-11-14 10:44:02 START web_traffic c=4 225s
+2026-11-14 10:47:48 END web_traffic
+2026-11-14 10:59:28 START mixed cpu=65% mem=29%
+2026-11-14 10:59:28 END mixed
+2026-11-14 11:09:55 START mem_ramp
+2026-11-14 11:09:55   mem step 18%
+2026-11-14 11:09:55   mem step 36%
+2026-11-14 11:09:55   mem step 48%
+2026-11-14 11:09:56 END mem_ramp
+2026-11-14 11:18:11 START mem_ramp
+2026-11-14 11:18:11   mem step 29%
+2026-11-14 11:18:11   mem step 37%
+2026-11-14 11:18:11   mem step 55%
+2026-11-14 11:18:12   mem step 70%
+2026-11-14 11:18:12 END mem_ramp
+2026-11-14 11:25:47 START disk_io 478MB
+2026-11-14 11:27:46 END disk_io
+2026-11-14 11:33:03 START mem_ramp
+2026-11-14 11:33:03   mem step 19%
+2026-11-14 11:33:03   mem step 38%
+2026-11-14 11:33:04 END mem_ramp
+2026-11-14 11:38:06 START leak
+2026-11-14 11:44:47 END leak
+2026-11-14 11:52:39 START backup
+2026-11-14 11:55:58 END backup
+2026-11-14 12:08:51 START burst
+2026-11-14 12:08:53 END burst
+2026-11-14 12:20:52 START cpu_ramp
+2026-11-14 12:20:52   cpu step 24%
+2026-11-14 12:20:52   cpu step 46%
+2026-11-14 12:20:52   cpu step 60%
+2026-11-14 12:20:52   cpu step 87%
+2026-11-14 12:20:53 END cpu_ramp
+2026-11-14 12:31:41 START cpu_ramp
+2026-11-14 12:31:41   cpu step 25%
+2026-11-14 12:31:41   cpu step 45%
+2026-11-14 12:31:41   cpu step 67%
+2026-11-14 12:31:41 END cpu_ramp
+2026-11-14 12:37:11 START disk_io 378MB
+2026-11-14 12:38:29 END disk_io
+2026-11-14 12:49:22 START leak
+2026-11-14 12:56:03 END leak
+2026-11-14 13:01:52 START mem_ramp
+2026-11-14 13:01:52   mem step 27%
+2026-11-14 13:01:52   mem step 45%
+2026-11-14 13:01:52   mem step 57%
+2026-11-14 13:01:52   mem step 70%
+2026-11-14 13:01:52 END mem_ramp
+2026-11-14 13:13:01 START web_traffic c=4 214s
+2026-11-14 13:16:35 END web_traffic
+2026-11-14 13:23:14 START backup
+2026-11-14 13:26:19 END backup
+2026-11-14 13:37:08 START web_traffic c=2 204s
