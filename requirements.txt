@@ -9,3 +9,7 @@ scipy==1.18.1
 six==1.17.0
 threadpoolctl==3.7.0
 tzdata==2026.5
+matplotlib
+ipykernel
+nbconvert
+tabulate
