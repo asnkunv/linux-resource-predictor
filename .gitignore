@@ -1,16 +1,5 @@
 # ==========================================
-# 1. Machine Learning Models
-# ==========================================
-# Ignore serialized model files to avoid bloating the repository
-models/*
-!models/.gitkeep
-*.pkl
-*.joblib
-*.h5
-*.onnx
-
-# ==========================================
-# 2. Python Caches & Virtual Environments
+# 1. Python Caches & Virtual Environments
 # ==========================================
 __pycache__/
 *.py[cod]
@@ -26,14 +15,14 @@ pip-log.txt
 pip-delete-this-directory.txt
 
 # ==========================================
-# 3. Configuration & Secrets
+# 2. Configuration & Secrets
 # ==========================================
 # Ignore local environment variables and sensitive system thresholds
 .env
 .env.local
 
 # ==========================================
-# 4. IDEs & OS Junk
+# 3. IDEs & OS Junk
 # ==========================================
 .vscode/
 .idea/
