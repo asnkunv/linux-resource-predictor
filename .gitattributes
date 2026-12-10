@@ -1,0 +1,5 @@
+# Scripts run on Linux: keep Linux line endings even in a Windows checkout
+*.sh     text eol=lf
+*.py     text eol=lf
+*.conf   text eol=lf
+*.ipynb  text eol=lf

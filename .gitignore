@@ -41,3 +41,7 @@ pip-delete-this-directory.txt
 Thumbs.db
 
 tmp_test/
+# Runtime logs and state of the remediation cycle
+logs/actions.log
+logs/predictions.log
+logs/state/
